@@ -1,0 +1,5 @@
+effect,estimate,lo,hi,order
+Loses a starter's minutes,-1.101,-1.342,-0.860,1
+Gains a starter's minutes,0.599,0.322,0.877,2
+"Loses one, gains one",-0.502,-0.815,-0.188,3
+Spends $1M more (prior year),0.586,0.327,0.846,4
