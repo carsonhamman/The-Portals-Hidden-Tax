@@ -4,7 +4,7 @@ This is my entry for Purdue's Boiler Up, Hammer Data challenge (Love Data Week 2
 I wanted to see if the transfer portal is pulling the best players away from mid-major
 women's basketball programs, and how much that actually costs them in wins.
 
-Dashboard: [Tableau Public link]
+Dashboard: [(https://public.tableau.com/app/profile/carson.hamman/viz/ThePortalshiddenTax/ThePortalsHiddenTax)]
 ## Data
 What's in here:
 - raw/CPIAUCNS.csv is CPI from FRED, which I used to adjust spending for inflation
