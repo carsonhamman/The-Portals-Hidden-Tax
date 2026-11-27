@@ -5,11 +5,8 @@ I wanted to see if the transfer portal is pulling the best players away from mid
 women's basketball programs, and how much that actually costs them in wins.
 
 Dashboard: [Tableau Public link]
-
 ## Data
 What's in here:
-- raw/eada/ has spending data from the Dept. of Education's EADA site
-  (https://ope.ed.gov/athletics/)
 - raw/CPIAUCNS.csv is CPI from FRED, which I used to adjust spending for inflation
   (https://fred.stlouisfed.org/series/CPIAUCNS)
 
@@ -18,6 +15,10 @@ What's not in here:
   It comes from ESPN through SportsDataverse's wehoop, and you can download it from the
   Big Ten Academic Alliance's Love Data Week page (https://btaa.org/technology/love-data-week).
   Put teams.csv, rankings.csv, games.csv, team_box.csv and game_box.csv in the raw folder.
+
+- The spending data from the Dept. of Education's EADA site (https://ope.ed.gov/athletics/).
+  GitHub wouldn't take the spreadsheets. Download the school-level data file for 2017–2020
+  and 2022–2025, save each one in raw/eada as schools_YYYY.xlsx (like schools_2025.xlsx).
 
 ## How to run it
 Set Stata's working directory to this folder and run code/00Master.do.
